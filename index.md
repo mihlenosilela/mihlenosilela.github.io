@@ -86,51 +86,6 @@ title: "Mihle Nosilela"
 
 <p><a href="https://www.youtube.com/watch?v=m-DMHiJB37A">▶️ Watch on YouTube</a></p>
 
-<h2 id="reflections">Reflections (STAR method)</h2>
-
-<h3>Reflection: Coding My CV Using Markdown</h3>
-
-<h4>Situation</h4>
-<p>As part of Project Presentation 3, I was required to convert my traditional Word-based CV into a digital CV coded entirely using GitHub Flavoured Markdown. This was my first time working in a developer-focused environment using GitHub, so the experience felt both challenging and exciting.</p>
-
-<h4>Task</h4>
-<p>My task was to learn Markdown syntax and apply it effectively to create a clean, readable, and professional CV suitable for viewing on GitHub Pages. The CV needed to clearly present my skills, education, and experience in a structured way.</p>
-
-<h4>Action</h4>
-<p>I started by learning the basics of Markdown, including headings, lists, links, and spacing. I did my own research and watched YouTube tutorials to better understand how the language works.</p>
-<p>I then restructured my CV into clear sections and removed unnecessary formatting from my original Word document. I focused on keeping the layout simple and easy to read. To ensure everything worked correctly, I regularly previewed my work both locally and on GitHub.</p>
-
-<h4>Result</h4>
-<p>The final CV is clean, well-structured, and easy to navigate. This project improved my technical documentation skills and gave me practical experience using GitHub as a professional tool. It also helped me understand how developers communicate using simple and structured formats. I now feel more confident using Markdown for documentation and building professional portfolios.</p>
-
-<h4>Challenges &amp; Solutions</h4>
-<p>One of the main challenges I faced was adjusting from a Word document to Markdown. Unlike Word, Markdown does not support advanced formatting, so I had to rethink how to present my information in a simpler way. I solved this by focusing on clarity and structure instead of design, using headings and spacing effectively.</p>
-<p>Another challenge was remembering the correct Markdown syntax, especially at the beginning. I often made small mistakes with formatting, but I improved by practicing regularly and referring to online guides until it became more familiar.</p>
-<p>Overall, these challenges helped me become more patient and detail-oriented, and they improved my ability to adapt to new tools and technologies.</p>
-
-<hr>
-
-<h3>Reflection: Using GitHub Pages</h3>
-
-<h4>Situation</h4>
-<p>I was required to deploy my digital portfolio online using GitHub Pages so that it could be accessed by lecturers and potential employers.</p>
-
-<h4>Task</h4>
-<p>My task was to correctly configure GitHub Pages, ensure all Markdown files were rendered properly, and verify that my portfolio was publicly accessible. This was also going to help me earn marks for my PRP module.</p>
-
-<h4>Action</h4>
-<p>I created a repository named after my GitHub username and enabled GitHub Pages from the repository settings. I built my CV, and in fact the entire portfolio, using Markdown, and tested the live site thoroughly. I checked navigation, links, and video embedding to make sure everything worked correctly. At first I had difficulty showing my mock interview video on the portfolio, so I added a link that redirects to it. Later I embedded the YouTube video directly on the homepage so it plays on the site.</p>
-
-<h4>Challenges &amp; Solutions</h4>
-<p>One of the main challenges I encountered was displaying my mock interview video. The video file was too large to store in the repository, so I could not embed it directly. I solved this by uploading it to YouTube and linking and embedding it from there. This kept the video accessible without affecting the performance or structure of the site.</p>
-<p>Another challenge was ensuring that all Markdown files rendered consistently across the portfolio. Some formatting elements initially appeared differently than expected. I addressed this by reviewing GitHub Markdown guidelines and testing the pages multiple times until the layout was clean and professional.</p>
-<p>These challenges helped me develop problem-solving skills and taught me the importance of flexibility and testing when working with web-based platforms.</p>
-
-<h4>Result</h4>
-<p>My portfolio was successfully deployed and is accessible online. This process helped me understand basic web deployment concepts and how GitHub can be used as a professional hosting platform. I now feel confident deploying and maintaining online portfolios, and I know that employers can find me through my portfolio.</p>
-
-<hr>
-
 <h3>Reflection: Mock Interview Video</h3><h2 id="reflections">Reflections (STAR method)</h2>
 
 <h3>Reflection: Coding My CV Using Markdown</h3>
@@ -177,7 +132,6 @@ title: "Mihle Nosilela"
 <hr>
 
 <h3>Reflection: Mock Interview Video</h3>
-<p>Read my full STAR reflection on the mock interview experience: <a href="/interview-video">Mock Interview Reflection</a>.</p>
 <p>Read my full STAR reflection on the mock interview experience: <a href="/interview-video">Mock Interview Reflection</a>.</p>
 
 ---
