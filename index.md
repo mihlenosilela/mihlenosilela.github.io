@@ -80,6 +80,12 @@ title: "Mihle Nosilela"
 <div class="tile"><b>Machine Learning</b>Basic data analysis using Python and Pandas</div>
 </div>
 
+<h2>Mock Interview</h2>
+<p>Watch my recorded interview where I demonstrate communication skills, confidence, and technical understanding.</p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/m-DMHiJB37A" title="Mock Interview" frameborder="0" allowfullscreen></iframe>
+
+<p><a href="https://www.youtube.com/watch?v=m-DMHiJB37A">▶️ Watch on YouTube</a></p>
+
 ## Projects
 
 <div class="feature">
