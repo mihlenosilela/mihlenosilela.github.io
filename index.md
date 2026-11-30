@@ -48,7 +48,7 @@ title: "Mihle Nosilela"
 
 <div class="panel">
 <h3>Diploma in Information and Communication Technology</h3>
-<p class="when">2023 – Present</p>
+<p class="when">2024 – Present</p>
 <p><strong>Cape Peninsula University of Technology (CPUT)</strong><br><em>Applications Development</em></p>
 <h3>National Senior Certificate (NSC)</h3>
 <p class="when">2023</p>
