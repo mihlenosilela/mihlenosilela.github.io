@@ -36,15 +36,16 @@ Watch my recorded interview where I demonstrate communication skills, confidence
 
 [![Watch the video](https://img.youtube.com/vi/m-DMHiJB37A/0.jpg)](https://www.youtube.com/watch?v=m-DMHiJB37A)
 
+▶️ [Watch on YouTube](https://www.youtube.com/watch?v=m-DMHiJB37A)
+
 ---
 
 ## CV
 Download my latest CV below:
 
-[ [Download CV](https://img.youtube.com/vi/abc123xyz/0.jpg)](https://github.com/mihlenosilela/mihlenosilela.github.io/blob/main/index.md)
+[Download CV](https://mihlenosilela.github.io/assets/Mihle-Nosilela-CV.pdf)
 
 ---
-
 ## Goals
 - Become a full-stack developer
 - Improve system design and architecture skills
